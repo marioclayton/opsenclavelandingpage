@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
+import Image from 'next/image';
 
 // Form validation schema
 const waitlistSchema = z.object({
@@ -45,7 +46,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
           <div className="text-center">
             <div className="mb-8">
-              <img src="/images/logo.png" alt="Ops Enclave Logo" className="h-16 mx-auto" />
+              <Image src="/images/logo.png" alt="Ops Enclave Logo" width={64} height={64} className="mx-auto" />
             </div>
             <div className="inline-flex items-center px-4 py-2 bg-orange-100 text-orange-800 rounded-full text-sm font-medium mb-8">
               🚀 Coming Soon - Early Access Available
@@ -313,7 +314,7 @@ export default function Home() {
             Pricing That Works for Small Business
           </h2>
           <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
-            We're building pricing that's friendly for small businesses:
+            We&apos;re building pricing that&apos;s friendly for small businesses:
           </p>
           
           <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-12">
@@ -351,10 +352,10 @@ export default function Home() {
               <div className="bg-green-100 border border-green-300 rounded-lg p-8">
                 <div className="text-green-600 text-4xl mb-4">✅</div>
                 <h3 className="text-xl font-semibold text-green-800 mb-2">
-                  You're on the list!
+                  You&apos;re on the list!
                 </h3>
                 <p className="text-green-700">
-                  We'll send you updates and early access when we launch.
+                  We&apos;ll send you updates and early access when we launch.
                 </p>
               </div>
             ) : (
@@ -409,7 +410,7 @@ export default function Home() {
       <footer className="bg-gray-900 text-gray-300 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="mb-8">
-            <img src="/images/logo.png" alt="Ops Enclave Logo" className="h-12 mx-auto mb-4" />
+            <Image src="/images/logo.png" alt="Ops Enclave Logo" width={48} height={48} className="mx-auto mb-4" />
             <h3 className="text-2xl font-bold text-white mb-2">Ops Enclave</h3>
             <p className="text-gray-400">
               Made for contractors, cleaners, and service pros who deserve better tools.
